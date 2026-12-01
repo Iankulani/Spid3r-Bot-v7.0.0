@@ -11,9 +11,8 @@ and analyze packet captures—all from their preferred messaging interface.
 Whether in the SOC or in the field, operators maintain complete situational awareness via encrypted chat channels.
 
 Spid3r-Bot-v7.0.0 bridges the gap between human intuition and machine speed, delivering an autonomous cyber operations center that fits in your pocket. 
-From red team simulations to blue team hardening, from real-time threat intelligence to automated incident response—Spid3r-Bot-v7.0.0 is t
-he silent guardian that never sleeps, engineered for defenders who demand relentless, intelligent automation across every digital frontier.
-
+From red team simulations to blue team hardening, from real-time threat intelligence to automated incident response—Spid3r-Bot-v7.0.0 is
+the silent guardian that never sleeps, engineered for defenders who demand relentless, intelligent automation across every digital frontier.
 
 ## How to clone the repo
 ```bash
